@@ -1,0 +1,3 @@
+{
+  "extends": "@pitchdeck4/config/tsconfig.base.json"
+}
